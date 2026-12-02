@@ -1,0 +1,56 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <AssemblyName>CW.AudioVideoQoL</AssemblyName>
+    <RootNamespace>CW_NativeOptionsAudioVideo</RootNamespace>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <Version>1.3.0</Version>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <DebugType>none</DebugType>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <!-- Rutas editables (o pasar con /p:GameDir=...) -->
+    <GameDir Condition="'$(GameDir)' == ''">C:\Users\lauta\Desktop\2 CW\Content Warning Nuevo</GameDir>
+    <BepInExCore Condition="'$(BepInExCore)' == ''">C:\Users\lauta\Desktop\2 CW\BepInEx-BepInExPack-5.4.2305\BepInExPack\BepInEx\core</BepInExCore>
+    <Managed>$(GameDir)\Content Warning_Data\Managed</Managed>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="BepInEx"><HintPath>$(BepInExCore)\BepInEx.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="0Harmony"><HintPath>$(BepInExCore)\0Harmony.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="Assembly-CSharp"><HintPath>$(Managed)\Assembly-CSharp.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="Assembly-CSharp-firstpass"><HintPath>$(Managed)\Assembly-CSharp-firstpass.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="UnityEngine"><HintPath>$(Managed)\UnityEngine.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="UnityEngine.CoreModule"><HintPath>$(Managed)\UnityEngine.CoreModule.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="UnityEngine.AudioModule"><HintPath>$(Managed)\UnityEngine.AudioModule.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="UnityEngine.VideoModule"><HintPath>$(Managed)\UnityEngine.VideoModule.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="UnityEngine.UnityWebRequestModule"><HintPath>$(Managed)\UnityEngine.UnityWebRequestModule.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="UnityEngine.UnityWebRequestAudioModule"><HintPath>$(Managed)\UnityEngine.UnityWebRequestAudioModule.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="Unity.RenderPipelines.Universal.Runtime"><HintPath>$(Managed)\Unity.RenderPipelines.Universal.Runtime.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="Unity.RenderPipelines.Core.Runtime"><HintPath>$(Managed)\Unity.RenderPipelines.Core.Runtime.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="UnityEngine.UI"><HintPath>$(Managed)\UnityEngine.UI.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="UnityEngine.UIModule"><HintPath>$(Managed)\UnityEngine.UIModule.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="UnityEngine.InputLegacyModule"><HintPath>$(Managed)\UnityEngine.InputLegacyModule.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="UnityEngine.PhysicsModule"><HintPath>$(Managed)\UnityEngine.PhysicsModule.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="UnityEngine.ParticleSystemModule"><HintPath>$(Managed)\UnityEngine.ParticleSystemModule.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="UnityEngine.TextRenderingModule"><HintPath>$(Managed)\UnityEngine.TextRenderingModule.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="Unity.TextMeshPro"><HintPath>$(Managed)\Unity.TextMeshPro.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="Unity.Mathematics"><HintPath>$(Managed)\Unity.Mathematics.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="Zorro.Settings.Runtime"><HintPath>$(Managed)\Zorro.Settings.Runtime.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="Zorro.UI.Runtime"><HintPath>$(Managed)\Zorro.UI.Runtime.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="ModalAssembly"><HintPath>$(Managed)\ModalAssembly.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="Zorro.Core.Runtime"><HintPath>$(Managed)\Zorro.Core.Runtime.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="Zorro.Recorder"><HintPath>$(Managed)\Zorro.Recorder.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="PlayEveryWare.VideoEncoding"><HintPath>$(Managed)\PlayEveryWare.VideoEncoding.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="PhotonVoice"><HintPath>$(Managed)\PhotonVoice.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="PhotonVoice.API"><HintPath>$(Managed)\PhotonVoice.API.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="PhotonUnityNetworking"><HintPath>$(Managed)\PhotonUnityNetworking.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="PhotonRealtime"><HintPath>$(Managed)\PhotonRealtime.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="Photon3Unity3D"><HintPath>$(Managed)\Photon3Unity3D.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="Sirenix.Serialization"><HintPath>$(Managed)\Sirenix.Serialization.dll</HintPath><Private>False</Private></Reference>
+  </ItemGroup>
+
+</Project>
+
