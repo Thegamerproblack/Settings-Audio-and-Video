@@ -51,6 +51,19 @@ Everything is built directly into the game's normal **Settings** menu (`ESC -> S
 
 ---
 
+## Vanilla Game Bug Fixes (Included Automatically)
+In addition to its configurable features, this mod also fixes several long-standing **vanilla Content Warning bugs**:
+* **Diving Bell Inner-Edge Oxygen Loss:** In vanilla, the Diving Bell detects players with a centered sphere that curves away from the floor corners, causing your oxygen to keep draining if you stand against the inner walls. Fixed non-invasively using cylindrical detection + wall line-of-sight checks (100% compatible with mods that modify or resize the Diving Bell).
+* **TV Black-Screen Freeze on Empty / Interrupted Clips:** In vanilla, if a monster (like Snatcho) makes you drop the camera on the exact frame recording starts, the game creates a 0-byte `output.webm` (`CLIP HAS NO FRAMES!`) that freezes the TV on a black screen (or shows `Failed To Get Video Path` to teammates). Empty, missing, or corrupt clips are now skipped automatically so the full video plays cleanly.
+* **Sponsorship Deal Progress Reset After Save Reload:** Fixes a vanilla bug in `NetworkJackass_4` (damage on camera) and `NetworkLongClip_6` where reloading a saved game left internal progress counters at `0`, wiping previously earned deal progress on the next upload.
+* **Long Items Getting Trapped Under the Floor:** Prevents long tools (Boom Mic, Shock Stick / Taser, Long Flashlight, Pro Flashlight) from clipping and getting stuck beneath the floor when equipped or aimed downward, popping them cleanly up and forward in front of you.
+* **`FAILED TO DELETE TEMP FOLDER` Error & Host Load Freeze:** Replaces vanilla's synchronous temp-folder deletion with lock-resilient background cleanup so slow drives or Windows Explorer / NVIDIA Overlay file locks never freeze loading or show an error popup.
+* **Camera StopRecording / OnDestroy Crashes:** Guards dropped or broken cameras against null-reference exceptions that can crash the recorder or freeze the Video Extraction Machine.
+* **3D Voice Doppler Pitch Warping:** Disables Unity's default 3D audio Doppler shift on player voices so fast movement or ragdoll jitter never distorts voice pitch.
+* **Negative Flashlight Battery Drain:** Clamps flashlight battery charge so drained flashlights left ON never go below `0%`.
+
+---
+
 ## Mod Compatibility & Modpacks
 Designed to serve as a clean, conflict-free base QoL mod alongside other mods:
 * **Unique Settings Tab IDs (`42801` / `42802`)** so custom tabs never collide with other settings mods.
